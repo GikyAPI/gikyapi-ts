@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.gem
+*.tgz
+__pycache__/
+.dart_tool/
+pubspec.lock
